@@ -1,0 +1,273 @@
+{
+  "slug": "payday",
+  "keyword": "PAYDAY",
+  "date": "2026-11-30",
+  "draft": false,
+  "instantdm": "pending",
+  "reel_status": "live on Instagram (posted without a guide file, added by the hourly checker)",
+  "case": "case-03",
+  "title": "The 20-Day Cold Email Setup Checklist: From Zero to Ready Before Payroll",
+  "description": "The day-by-day 20-day cold email setup checklist: audience, leads, verification, SPF/DKIM/DMARC and 14 days of warm-up, with a start-date calculator.",
+  "lead": "This is the full 20-day setup checklist from the reel. You get every task in order, day by day, why each one matters, and a simple way to work out the latest day you can start.",
+  "insider": "This is why we build the list and warm the inboxes before a client's campaign starts. In our 5 day blitz, the inboxes were already warm and the list was verified on day one, so **96,408 emails booked 25 calls in a single week**. The checklist is the easy part; running the list, the inboxes and the follow-ups every day is what we do for clients.",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why the date comes anyway"
+    },
+    {
+      "type": "p",
+      "text": "Say payroll is due in 30 days. That is just an example. It could be rent, a loan payment or a big client's contract ending. The date does not move because you are busy. If you start cold email on day 25, your inboxes are still warming up when the money is due."
+    },
+    {
+      "type": "p",
+      "text": "A careful cold email setup takes about **20 days** before you send your first real cold email. Most of that time is warm-up, and warm-up can't be rushed. So the real question is not \"should we start?\" It is \"what is the latest day we can start and still have calls booked in time?\""
+    },
+    {
+      "type": "tip",
+      "label": "The rule",
+      "text": "Count back from the date you need calls. Subtract 20 days for setup. That is your latest start day. Then start earlier."
+    },
+    {
+      "type": "h2",
+      "text": "The 20 days at a glance"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Days",
+        "Task",
+        "Done when"
+      ],
+      "rows": [
+        [
+          "1–2",
+          "Audience",
+          "You can describe your buyer in one sentence and have a filter list"
+        ],
+        [
+          "3–5",
+          "Leads",
+          "You have a list of real people at the right companies"
+        ],
+        [
+          "6",
+          "Verification",
+          "Every email is checked. Bad and risky ones are removed"
+        ],
+        [
+          "6–7",
+          "Domains, inboxes and DNS records",
+          "SPF, DKIM, DMARC and MX all pass a checker"
+        ],
+        [
+          "7–20",
+          "Warm-up (14 days)",
+          "Warm-up emails land in the main inbox and the health score is steady"
+        ],
+        [
+          "21",
+          "First cold emails",
+          "Small volume first, then ramp up slowly"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Some tasks overlap. You can buy domains on day 1 so they are ready earlier. But warm-up only starts once the inboxes and DNS records exist, so those 14 days always come last."
+    },
+    {
+      "type": "h2",
+      "text": "Step 1 (days 1–2): Audience"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** the list decides more than the copy. A great email to the wrong person gets no reply. **How:** write one sentence: \"We help [type of company] with [size] in [place] that [trigger or problem].\" Then turn it into filters: industry, company size, location, job title, and one signal (hiring, new funding, new location, running ads)."
+    },
+    {
+      "type": "prompt",
+      "label": "Audience prompt",
+      "text": "I run [type of business]. I sell [service] for about $[price].\nMy 3 best clients are: [describe each: industry, size, location, who signed].\n\n1) Write my ideal buyer in one sentence.\n2) Give me filters for a lead database: industries, employee range, locations, job titles of the decision maker.\n3) Give me 3 buying signals I can filter for (for example hiring for a role, new funding, opening a new location).\n4) List 3 types of companies that look similar but are a bad fit, so I can exclude them."
+    },
+    {
+      "type": "h2",
+      "text": "Step 2 (days 3–5): Leads"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** you need enough of the right people to send steadily for weeks, not a few days. **How:** pull leads with your filters from a lead database, add the person's first name, company, job title, website and one fact you can use in the first line. Remove your current clients, past clients and competitors."
+    },
+    {
+      "type": "h2",
+      "text": "Step 3 (day 6): Verification"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** emails to dead addresses bounce, and a high bounce rate tells inbox providers you are careless. **How:** run every email through a verifier. Keep only \"valid\". Remove \"invalid\". Treat \"catch-all\" and \"unknown\" as risky: leave them out, or send to them later in small batches. Once you send, keep your bounce rate under 2% (Instantly's guidance, see our [BRICKS guide](/guides/bricks.html))."
+    },
+    {
+      "type": "h2",
+      "text": "Step 4 (days 6–7): Domains, inboxes and DNS records"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** without these records, the big inbox providers don't trust your email. [Google's sender guidelines](https://support.google.com/mail/answer/81126) say every sender must set up SPF or DKIM and keep the spam rate in Postmaster Tools below 0.3%. Senders of more than 5,000 messages a day to Gmail must set up **SPF and DKIM and DMARC**, and the From domain must align with the SPF or DKIM domain."
+    },
+    {
+      "type": "p",
+      "text": "Microsoft is just as strict. [Outlook's rules for high-volume senders](https://techcommunity.microsoft.com/blog/outlook/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730) (more than 5,000 emails a day to Outlook.com, Hotmail and Live addresses) require SPF and DKIM to pass and DMARC of at least p=none, aligned with SPF or DKIM. Since May 2025, mail that fails is rejected, not just sent to junk. Even if you send less than that, set all of them up. It costs nothing."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Domains:** use separate sending domains, never your main business domain. Point each one to your real website.",
+        "**Inboxes:** create a few inboxes per domain with a real first and last name and a profile photo.",
+        "**SPF:** a DNS record that lists who may send email for your domain.",
+        "**DKIM:** a signature that proves the email was not changed on the way.",
+        "**DMARC:** tells providers what to do when SPF or DKIM fails. Start with p=none and a reporting address.",
+        "**MX:** lets the inbox receive replies. No MX record = replies bounce."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Our [DNS records guide](/blog/dns-records-for-cold-email.html) has the exact values. Check every domain with a free DNS checker before you start warm-up."
+    },
+    {
+      "type": "h2",
+      "text": "Step 5 (days 7–20): Warm-up, the part with no shortcuts"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** a new inbox has no history. If it suddenly emails strangers, it looks like a spammer. Google's guidelines say to start with a low volume, increase it slowly and avoid sudden spikes. **How:** turn on a warm-up tool on every inbox and send no cold email for 14 days. Check each inbox's warm-up score once a day. The full day-by-day plan is in our [BRICKS guide](/guides/bricks.html)."
+    },
+    {
+      "type": "tip",
+      "label": "Why starting late costs a month",
+      "text": "Skip warm-up and your emails land in spam. Then you have to fix the reputation and wait again. Starting 2 weeks late can easily cost you a full month."
+    },
+    {
+      "type": "h2",
+      "text": "Worked example: work out your latest start day"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "**Pick the date you need calls.** Example: payroll is due on day 30 (counting from today as day 1).",
+        "**Allow time for a call to turn into a deal.** Example: 5 days from the first calls. So you want first calls by about day 25.",
+        "**Allow time for replies.** First replies usually come in the first days of sending, so you want to send by about day 21.",
+        "**Subtract the setup.** Day 21 minus 20 days of setup = **day 1. Today.**",
+        "**Read the result.** If you start next week, you are already late for this date. Start today and use the date after it as your real target."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "This is example math, not a promise. Your timing depends on your offer, market and sales cycle. The point is the shape: setup time comes first, and it is fixed."
+    },
+    {
+      "type": "h2",
+      "text": "Problem finder: what goes wrong in the 20 days"
+    },
+    {
+      "type": "table",
+      "head": [
+        "What you see",
+        "Likely cause",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "Bounce rate above 2% on day 1 of sending",
+          "List not verified, or catch-all emails included",
+          "Stop, verify again, remove risky emails"
+        ],
+        [
+          "Warm-up emails going to spam",
+          "Missing or broken SPF, DKIM or DMARC",
+          "Check DNS records with a checker and fix them"
+        ],
+        [
+          "Replies bounce back to the sender",
+          "No MX record on the sending domain",
+          "Add the MX records from your email provider"
+        ],
+        [
+          "Zero replies after 1,000 people",
+          "Wrong audience or weak offer",
+          "Go back to step 1. Check the list before the copy"
+        ],
+        [
+          "Spam rate rising in Postmaster Tools",
+          "Too much volume too soon",
+          "Lower daily volume. Ramp up 10 a day at a time"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The month-one picture"
+    },
+    {
+      "type": "p",
+      "text": "Done right, you can see results in the first month: setup in days 1–20, first sends and replies after that. Most cold email programs need more than one month to read the numbers properly and improve the list and copy. That is why our standard program runs three months."
+    },
+    {
+      "type": "prompt",
+      "label": "20-day calendar prompt",
+      "text": "Today is [date]. I need booked sales calls by [date].\nMy offer: [what you sell, price].\nMy buyer: [one sentence].\nI will use [number] sending domains and [number] inboxes.\n\nMake me a day-by-day calendar from today:\n- days 1-2 audience, days 3-5 leads, day 6 verification, days 6-7 domains and DNS (SPF, DKIM, DMARC, MX), days 7-20 warm-up with no cold email\n- then a slow ramp of cold email per inbox per day\nFor each day, list the tasks and a 'done when' check.\nThen tell me plainly if I can still make my date, and what to do if not."
+    },
+    {
+      "type": "quote",
+      "text": "The date comes either way. The only choice is whether booked calls come with it."
+    }
+  ],
+  "resources": [
+    {
+      "name": "Google: Email sender guidelines",
+      "url": "https://support.google.com/mail/answer/81126",
+      "note": "SPF or DKIM for everyone; SPF, DKIM and DMARC above 5,000 a day; spam rate under 0.3%"
+    },
+    {
+      "name": "Microsoft: Outlook's requirements for high-volume senders",
+      "url": "https://techcommunity.microsoft.com/blog/outlook/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730",
+      "note": "SPF and DKIM pass, DMARC at least p=none; failing mail rejected since May 2025"
+    },
+    {
+      "name": "Google Postmaster Tools",
+      "url": "https://postmaster.google.com",
+      "note": "Free spam rate and reputation dashboard"
+    },
+    {
+      "name": "Our BRICKS guide",
+      "url": "https://wayneflow.com/guides/bricks.html",
+      "note": "The 14-day warm-up, day by day"
+    },
+    {
+      "name": "DNS records for cold email",
+      "url": "https://wayneflow.com/blog/dns-records-for-cold-email.html",
+      "note": "The exact SPF, DKIM and DMARC values"
+    },
+    {
+      "name": "Claude",
+      "url": "https://claude.ai",
+      "note": "Paste the audience and calendar prompts"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I skip warm-up if my domain is old?",
+      "a": "No. Use separate sending domains for cold email, and every new inbox needs its own warm-up. Old domains still need slow, steady volume before they send to strangers."
+    },
+    {
+      "q": "Can I do setup and warm-up faster than 20 days?",
+      "a": "You can finish the audience, leads and DNS faster. Warm-up is the fixed part. Rushing it is the most common reason emails land in spam."
+    },
+    {
+      "q": "Do I need DMARC if I send less than 5,000 emails a day?",
+      "a": "Google and Microsoft only require it above that volume, but it takes minutes to add and helps trust. Set up SPF, DKIM and DMARC on every sending domain."
+    },
+    {
+      "q": "When will I see the first booked call?",
+      "a": "Often in the first weeks of sending, but it depends on your offer, list and market. Plan for three months to get steady, readable results."
+    }
+  ]
+}

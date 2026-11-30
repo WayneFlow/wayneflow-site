@@ -1,0 +1,241 @@
+{
+  "slug": "boundary",
+  "keyword": "BOUNDARY",
+  "date": "2026-11-30",
+  "draft": false,
+  "instantdm": "pending",
+  "reel_status": "live on Instagram (posted without a guide file, added by the hourly checker)",
+  "case": "case-01",
+  "title": "The No-Script: How to Say No to Clients Without Being Arrogant",
+  "description": "Calm, copy-paste scripts to say no to free work, discounts, rush jobs and wrong-fit clients, plus the 3-step boundary method for agency owners.",
+  "lead": "This is the full no-script from the reel. You get the difference between arrogance and a boundary, the 3-step method, and word-for-word scripts for the 7 situations agency owners find hardest.",
+  "insider": "Saying no is much easier when new clients keep coming. For one agency client our campaigns brought **2,146 people who said \"Yes, tell me more\"** in four and a half months, about 100 interested replies a week. The script is the easy part; the list, the inboxes and the follow-ups that fill your calendar with the right clients are what we run for clients.",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Arrogance vs. a boundary"
+    },
+    {
+      "type": "p",
+      "text": "\"Ever since your agency started winning, you've become arrogant.\" Many agency owners hear this the first time they stop saying yes to everything. It hurts, so they go back to free extras and big discounts."
+    },
+    {
+      "type": "p",
+      "text": "But arrogance is treating people like they are beneath you. A boundary is something else: a clear, calm limit on what you will do, for what price, and when. There is a difference between disrespecting someone and refusing to be disrespected."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Arrogance sounds like",
+        "A boundary sounds like"
+      ],
+      "rows": [
+        [
+          "\"That's not my problem.\"",
+          "\"That's outside what we agreed. Here's what it would cost.\""
+        ],
+        [
+          "Ignoring messages for days",
+          "\"I reply within one working day.\""
+        ],
+        [
+          "\"Take it or leave it.\"",
+          "\"This is the price. Here's what you get for it.\""
+        ],
+        [
+          "Mocking a small budget",
+          "\"We're not the right fit at that budget. Here's who might be.\""
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        "You can be humble and still say no.",
+        "You can be kind and still charge full price.",
+        "Saying no to the wrong clients leaves room for the right ones."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why free yeses get expensive"
+    },
+    {
+      "type": "p",
+      "text": "Small extra requests add up. [PMI's 2018 Pulse of the Profession](https://www.pmi.org/learning/library/scope-creep-rising-11308) found that **52% of projects** completed in the previous 12 months experienced scope creep, up from 43% five years before. Most of it starts with a friendly \"can you just...\" and a yes with no limit."
+    },
+    {
+      "type": "h3",
+      "text": "Worked example: one free yes a week"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Say you give away **3 hours a week** of extra work for free.",
+        "Your rate is **$100 an hour**. 3 × $100 = **$300 a week**.",
+        "$300 × 52 weeks = **$15,600 a year** of work you did but never billed.",
+        "That is time you could spend on the clients who pay full price, or on finding new ones."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 3-step boundary method"
+    },
+    {
+      "type": "h3",
+      "text": "1. Write down the one thing you keep saying yes to for free"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** you can't hold a line you haven't named. **How:** look at the last month. Which request came up most? Extra revisions, extra calls, weekend messages, rush jobs, discounts? Pick the one that costs you most."
+    },
+    {
+      "type": "h3",
+      "text": "2. Decide your limit on it: scope, price or hours"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** a vague limit invites argument. A number doesn't. **How:** choose one: a scope limit (2 rounds of revisions), a price (extra round = $150) or hours (replies on working days, 9 to 6). Write it down before the next request comes."
+    },
+    {
+      "type": "h3",
+      "text": "3. Say it once, calmly, without sorry"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** \"sorry\" tells the client you are doing something wrong, which invites push-back. Repeating yourself sounds defensive. **How:** say the limit once, offer the paid option or the next step, and stop typing. Short is kind."
+    },
+    {
+      "type": "tip",
+      "label": "The formula",
+      "text": "Warm opener + the limit + the option. \"Happy to help. That's outside this month's scope. It would be $X. Want me to go ahead?\""
+    },
+    {
+      "type": "h2",
+      "text": "The no-scripts (copy and paste)"
+    },
+    {
+      "type": "prompt",
+      "label": "1. Free extra work",
+      "text": "Happy to do that. It sits outside what we agreed for this month, so it would be an extra: [task] = $[price], ready by [date].\n\nWant me to go ahead? Just reply \"yes\" and I'll add it to this month's invoice."
+    },
+    {
+      "type": "prompt",
+      "label": "2. Discount request",
+      "text": "I understand budgets are tight. Our price stays at $[price] because that's what it takes to do this properly.\n\nIf the budget is fixed, we can lower the scope instead: [smaller option] for $[lower price]. Which works better for you?"
+    },
+    {
+      "type": "prompt",
+      "label": "3. After-hours messages",
+      "text": "Got your message. I'm offline for the evening and will reply first thing tomorrow by [time].\n\nIf something is truly urgent (site down, ads overspending), call [number]."
+    },
+    {
+      "type": "prompt",
+      "label": "4. Rush job",
+      "text": "We can do it by [rush date]. Rush work moves other projects, so it's +[percent]% on the normal price.\n\nOr we can deliver at the normal price by [normal date]. Which do you prefer?"
+    },
+    {
+      "type": "prompt",
+      "label": "5. Wrong-fit client",
+      "text": "Thanks for thinking of us. Based on what you've shared, I don't think we're the right fit for this, and I'd rather tell you now than waste your time.\n\n[Name/type of provider] may be a better match for [their need]."
+    },
+    {
+      "type": "prompt",
+      "label": "6. More revision rounds",
+      "text": "We've done the [2] rounds included in the project. I'm glad to keep going: each extra round is $[price] and takes [number] days.\n\nShould I start round [3]?"
+    },
+    {
+      "type": "prompt",
+      "label": "7. Late payment before more work",
+      "text": "Quick note: invoice #[number] for $[amount] was due on [date]. We'll start the next piece of work as soon as it's paid.\n\nHere's the payment link again: [link]. Thanks!"
+    },
+    {
+      "type": "h2",
+      "text": "Common mistakes"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Mistake",
+        "Why it backfires",
+        "Do this instead"
+      ],
+      "rows": [
+        [
+          "Starting with \"Sorry, but...\"",
+          "Makes the limit sound like a mistake",
+          "Start with \"Happy to help\" or \"Thanks for asking\""
+        ],
+        [
+          "Explaining for three paragraphs",
+          "Gives the client points to argue with",
+          "Limit + option. Two or three lines"
+        ],
+        [
+          "Saying yes on a call, then billing later",
+          "The client feels tricked",
+          "\"Happy to, I'll send the price today\""
+        ],
+        [
+          "Setting the limit only after you're angry",
+          "Comes out sharp, sounds arrogant",
+          "Decide the limit before the next request"
+        ],
+        [
+          "Different rules for different clients",
+          "Clients talk, and it feels unfair",
+          "Same limits and prices for everyone"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Write your own no-script with Claude"
+    },
+    {
+      "type": "prompt",
+      "label": "Boundary prompt",
+      "text": "I run a [type of agency]. A client keeps asking for [the request] without paying for it.\nWhat we agreed: [scope].\nMy limit: [scope, price or hours].\nThe client is [important / new / long-term], and the tone we use is [friendly / formal].\n\nWrite me 3 short versions of a message that says no or offers the paid option. Rules: no \"sorry\", no long explanations, under 60 words each, warm but firm. Then write one line I can say on a call."
+    },
+    {
+      "type": "quote",
+      "text": "Kind and firm are not opposites. Say it once, calmly, and let the right clients stay."
+    }
+  ],
+  "resources": [
+    {
+      "name": "PMI: Scope Patrol (2018 Pulse of the Profession)",
+      "url": "https://www.pmi.org/learning/library/scope-creep-rising-11308",
+      "note": "52% of projects experienced scope creep"
+    },
+    {
+      "name": "Our SCOPE guide",
+      "url": "https://wayneflow.com/guides/scope.html",
+      "note": "The scope fence template and change-order form"
+    },
+    {
+      "name": "Our JENGA guide",
+      "url": "https://wayneflow.com/guides/jenga.html",
+      "note": "Client mix checklist: depend less on any one client"
+    },
+    {
+      "name": "Claude",
+      "url": "https://claude.ai",
+      "note": "Paste the boundary prompt"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Won't saying no make me lose clients?",
+      "a": "Sometimes you lose the wrong ones. Most good clients respect a clear, calm limit, especially when you offer a paid option instead of a flat no."
+    },
+    {
+      "q": "What if the client is my biggest one?",
+      "a": "That's when boundaries feel hardest, and it's a sign you depend on them too much. Use the same script, and work on adding new clients (see our JENGA guide)."
+    },
+    {
+      "q": "Should I ever do free extra work?",
+      "a": "Sometimes, on purpose: a small favor you choose, once. Say it out loud: \"This one's on us.\" That way it's a gift, not the new normal."
+    }
+  ]
+}

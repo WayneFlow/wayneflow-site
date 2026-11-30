@@ -1,0 +1,282 @@
+{
+  "slug": "jenga",
+  "keyword": "JENGA",
+  "date": "2026-11-30",
+  "draft": false,
+  "instantdm": "pending",
+  "reel_status": "live on Instagram (posted without a guide file, added by the hourly checker)",
+  "case": "case-02",
+  "title": "The Client Mix Checklist: Find Your Risk Client Before They Leave",
+  "description": "A simple client mix checklist for agencies: work out each client's share of income, spot any client above 40%, and plan how many new clients you need.",
+  "lead": "This is the full client mix checklist from the reel. You get the 10-minute math to find your risk client, a worked example, a safety table, and a plan to add new clients before one leaves.",
+  "insider": "This is the exact problem we solve for clients: new deals arriving on purpose, not by luck. For one construction software client we booked **31 sales-qualified demos, and their team closed 6 annual contracts**. Doing the math is the easy part; the list, the warm inboxes and the follow-ups that keep new clients coming are what we run for clients.",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "It's not bad luck. It's math."
+    },
+    {
+      "type": "p",
+      "text": "Every agency loses a client sooner or later. A new marketing head arrives, budgets get cut, the company is sold. You can't stop that. What you can control is how much one goodbye hurts."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Your clients",
+        "Biggest client's share",
+        "One client leaves",
+        "You keep"
+      ],
+      "rows": [
+        [
+          "1 client",
+          "100%",
+          "You lose 100%",
+          "0%"
+        ],
+        [
+          "2 equal clients",
+          "50%",
+          "You lose 50%",
+          "50%"
+        ],
+        [
+          "4 equal clients",
+          "25%",
+          "You lose 25%",
+          "75%"
+        ],
+        [
+          "10 equal clients",
+          "10%",
+          "You lose 10%",
+          "90%"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Same loss. Very different month. With more clients, the tower wobbles, but it does not fall."
+    },
+    {
+      "type": "p",
+      "text": "Big companies take this seriously too. Under US accounting rules for public companies (ASC 280), if one customer brings in **10% or more of revenue**, the company must disclose that fact ([Deloitte's guide to the rule](https://dart.deloitte.com/USDART/home/codification/presentation/asc280-10/roadmap-segment-reporting/chapter-5-entity-wide-disclosures/5-7-information-about-major-customers)). Investors want to know when one customer matters that much."
+    },
+    {
+      "type": "h2",
+      "text": "The client mix checklist (10 minutes)"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "**Write what each client pays you a month.** Use the average of the last 3 months for clients whose bills change.",
+        "**Add them up.** That is your total monthly income from clients.",
+        "**Divide each client by the total.** Client ÷ total × 100 = that client's share in %.",
+        "**Circle any client above 40%.** That is your risk number.",
+        "**Write your monthly costs** (payroll, rent, tools, your own pay). Then check: if your biggest client left tomorrow, could the rest pay those costs?",
+        "**Set a target:** how many new clients you need so no single client is above 40%, and later 25%.",
+        "**Start outbound lead generation now**, so new clients arrive before one leaves, not after."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to read your numbers"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Biggest client's share",
+        "What it means",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "Under 25%",
+          "Healthy. One goodbye hurts but won't sink you",
+          "Keep adding clients steadily"
+        ],
+        [
+          "25% to 40%",
+          "Watch it. One goodbye means a hard month",
+          "Add 1–2 clients this quarter"
+        ],
+        [
+          "Above 40%",
+          "Risk. This client controls your cash flow",
+          "Make new clients the top priority now"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "These bands are our rule of thumb, not an official rule. Use them as a starting point and adjust to your own costs and savings."
+    },
+    {
+      "type": "h2",
+      "text": "Worked example: an agency with 4 clients"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Client",
+        "Pays a month",
+        "Share of income"
+      ],
+      "rows": [
+        [
+          "Client A",
+          "$18,000",
+          "45%"
+        ],
+        [
+          "Client B",
+          "$10,000",
+          "25%"
+        ],
+        [
+          "Client C",
+          "$8,000",
+          "20%"
+        ],
+        [
+          "Client D",
+          "$4,000",
+          "10%"
+        ],
+        [
+          "Total",
+          "$40,000",
+          "100%"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        "**Find the risk client.** Client A is $18,000 ÷ $40,000 = **45%**. That is above 40%.",
+        "**Test the goodbye.** If A leaves, income drops to $40,000 − $18,000 = **$22,000**. You keep 55%.",
+        "**Compare with costs.** Say costs are $30,000 a month. $22,000 − $30,000 = **$8,000 short every month** until you replace A.",
+        "**Get A under 40%.** $18,000 ÷ 0.40 = $45,000. You need total income above **$45,000**, so more than $5,000 of new monthly income.",
+        "**Get A under 25%.** $18,000 ÷ 0.25 = $72,000. You need **$32,000** of new monthly income. At $8,000 per new client, that is **4 new clients**."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice the goal is not to lose Client A. It is to make sure A leaving is a bad month, not the end of the agency."
+    },
+    {
+      "type": "h2",
+      "text": "How many sales calls do 4 new clients need?"
+    },
+    {
+      "type": "p",
+      "text": "Work backward from your own close rate. In our construction software case study (below), **1 in 5 demos became a signed contract**. At that rate, 4 new clients need about 4 × 5 = **20 good sales calls**. Use your own close rate if you know it. If you close 1 in 3, you need about 12 calls."
+    },
+    {
+      "type": "tip",
+      "label": "The point",
+      "text": "Referrals arrive when they want. Outbound lets you decide how many calls you get. That is how you add clients on purpose."
+    },
+    {
+      "type": "h2",
+      "text": "Common mistakes"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Mistake",
+        "Why it hurts",
+        "Fix"
+      ],
+      "rows": [
+        [
+          "Doing this math only after a client leaves",
+          "By then it's too late to replace the income",
+          "Check your client mix every month"
+        ],
+        [
+          "Waiting for referrals to fill the gap",
+          "You can't control when they arrive",
+          "Run steady outbound so calls come every week"
+        ],
+        [
+          "Giving the big client special discounts to keep them",
+          "Your share of income from them stays high and your margin drops",
+          "Keep fair pricing and grow the rest of the base"
+        ],
+        [
+          "Starting outbound the week the client leaves",
+          "Setup and warm-up take about 20 days before the first email",
+          "Start while things are good"
+        ],
+        [
+          "Counting one-off projects as steady income",
+          "Your real monthly base is smaller than you think",
+          "Use monthly retainers or 3-month averages"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Do this today"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Fill in the table above with your own clients",
+        "Write your risk number: your biggest client's share",
+        "Write how many new clients would bring it under 40%",
+        "Block one hour this week to start outbound for those clients"
+      ]
+    },
+    {
+      "type": "prompt",
+      "label": "Client mix prompt",
+      "text": "Here are my clients and what each pays me a month:\n[Client name or letter: $amount]\n[...]\nMy monthly costs are $[amount]. My average new client pays $[amount] a month. I close about 1 in [number] sales calls.\n\n1) Show each client's share of my income in %.\n2) Flag any client above 40% and above 25%.\n3) For my biggest client, show what happens to my income and costs if they leave.\n4) Tell me how much new monthly income, how many new clients and how many sales calls I need so no client is above 40%, then above 25%.\nShow every calculation."
+    },
+    {
+      "type": "quote",
+      "text": "You can't stop a client from leaving. You can stop it from knocking the whole tower over."
+    }
+  ],
+  "resources": [
+    {
+      "name": "Deloitte: ASC 280 information about major customers",
+      "url": "https://dart.deloitte.com/USDART/home/codification/presentation/asc280-10/roadmap-segment-reporting/chapter-5-entity-wide-disclosures/5-7-information-about-major-customers",
+      "note": "Public companies disclose any customer at 10% or more of revenue"
+    },
+    {
+      "name": "Our PAYDAY guide",
+      "url": "https://wayneflow.com/guides/payday.html",
+      "note": "The 20-day cold email setup checklist"
+    },
+    {
+      "name": "Our CLIENTS guide",
+      "url": "https://wayneflow.com/guides/clients.html",
+      "note": "Reverse calculator: clients, calls, emails, inboxes"
+    },
+    {
+      "name": "Claude",
+      "url": "https://claude.ai",
+      "note": "Paste the client mix prompt"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is having one big client always bad?",
+      "a": "No. A big client is great. The risk is depending on them. If losing them would mean you can't pay your costs, add more clients until it wouldn't."
+    },
+    {
+      "q": "Why 40%?",
+      "a": "It's our rule of thumb from the reel. Above that, one client controls your cash flow. Many owners aim for 25% or less as the next step."
+    },
+    {
+      "q": "How often should I check my client mix?",
+      "a": "Once a month, when you send invoices. It takes 10 minutes."
+    },
+    {
+      "q": "Should I drop my biggest client to fix the mix?",
+      "a": "No. Grow the rest of your base so their share goes down on its own."
+    }
+  ]
+}
