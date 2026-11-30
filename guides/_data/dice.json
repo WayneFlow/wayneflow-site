@@ -1,0 +1,259 @@
+{
+  "slug": "dice",
+  "keyword": "DICE",
+  "date": "2026-11-30",
+  "draft": false,
+  "instantdm": "pending",
+  "reel_status": "live on Instagram (posted 2026-11-29)",
+  "case": "case-04",
+  "title": "The Sample Size Guide: How Many Cold Emails You Need Before Results Mean Anything",
+  "description": "Why 200 cold emails prove nothing: the sample size table, the 4 rules for reading results, and how big a test must be before you trust it.",
+  "lead": "This is the full sample size guide from the reel. You get a table that shows how much luck hides in small tests, the 4 rules for reading your cold email results, and a simple way to size any test before you send it.",
+  "insider": "This is why we never judge a client campaign on one small batch. In one quarter we sent **236,545 emails and got 1,061 interested leads**, with steady sending every week. At that volume, one bad week is just noise and the trend is easy to read. Picking the test is the easy part; the list, the warm inboxes and the steady volume that make the numbers trustworthy are what we run for clients.",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why one roll of the dice tells you nothing"
+    },
+    {
+      "type": "p",
+      "text": "Roll a dice once and you get a six. Is the dice loaded? You can't tell. One roll is luck. Roll it 100 times and the truth shows up, because the luck evens out."
+    },
+    {
+      "type": "p",
+      "text": "Cold email works the same way. Every reply is a small roll of the dice. Who opened their inbox that morning, who was on vacation, who just signed with someone else. With a small number of emails, that luck is bigger than the thing you are trying to measure."
+    },
+    {
+      "type": "tip",
+      "label": "The rule",
+      "text": "Small test, big luck. Big test, small luck. Fix the volume first, then fix the copy."
+    },
+    {
+      "type": "h2",
+      "text": "The sample size table: how much luck hides in your test"
+    },
+    {
+      "type": "p",
+      "text": "Say your campaign's true reply rate is **3.43%**. That is the average reply rate in the [Instantly 2026 Cold Email Benchmark Report](https://instantly.ai/cold-email-benchmark-report-2026). Here is what you could see by pure luck, depending on how many emails you send. We used the standard 95% range for a percentage (the normal approximation)."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Emails sent",
+        "Replies you'd expect",
+        "What you might see by luck",
+        "Useful?"
+      ],
+      "rows": [
+        ["200", "about 7", "0.9% to 6.0%", "No. A great campaign and a bad one look the same"],
+        ["500", "about 17", "1.8% to 5.0%", "Barely. Only spots huge problems"],
+        ["1,000", "about 34", "2.3% to 4.6%", "Rough read"],
+        ["3,000", "about 103", "2.8% to 4.1%", "Good read on one campaign"],
+        ["12,000", "about 412", "3.1% to 3.8%", "Clear read. Luck is small"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at the first row. Same campaign, same copy, same list. One week you see 0.9% and decide cold email is dead. Another week you see 6% and think you found the magic email. Both are the dice, not the campaign."
+    },
+    {
+      "type": "h2",
+      "text": "Worked example: why 200 emails can't find a buyer"
+    },
+    {
+      "type": "p",
+      "text": "Replies are not the goal. Interested buyers are. They are much rarer, so they need even more volume."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "**Take a real rate.** In our full-quarter case study (below), 236,545 emails brought 1,061 interested leads. 236,545 ÷ 1,061 = **about 1 interested lead per 223 emails**.",
+        "**Apply it to a tiny test.** 200 emails ÷ 223 = **about 0.9 interested leads**. Less than one.",
+        "**Check the luck.** At that rate, there is about a **41% chance** that 200 emails bring zero interested leads, even when the campaign is working.",
+        "**Apply it to real volume.** 12,000 emails ÷ 223 = **about 54 interested leads**, if the rate holds. Now one quiet day doesn't change the picture."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "This is example math, not a promise. Your rate depends on your offer, list and market. The point is the shape: tiny tests can easily show zero, even when nothing is wrong."
+    },
+    {
+      "type": "h2",
+      "text": "The 4 rules for reading cold email results"
+    },
+    {
+      "type": "h3",
+      "text": "1. Don't judge a campaign by one weak week"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** weekly numbers swing with holidays, news, and who happened to be in your list that week. **How:** read results by the total number of people contacted, not by the calendar. Look at a running total and a 4-week trend. Only react when the trend moves, not one week."
+    },
+    {
+      "type": "h3",
+      "text": "2. Wait out the 2-week warm-up before you read the numbers"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** new inboxes need time to build a good name with Gmail and Outlook. In the first two weeks you are sending small volumes and some emails may land in spam, so the numbers are not your real numbers yet. **How:** count the warm-up as setup, not as a test. Start the test clock when inboxes send at full daily volume. Our [BRICKS guide](/guides/bricks.html) has the day-by-day warm-up checklist."
+    },
+    {
+      "type": "h3",
+      "text": "3. Test with enough volume so luck can't fool you"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** see the table above. **How:** decide the size of the test before you send, not after. As a rule of thumb, aim for at least 1,000 people per version for a rough read and 3,000 or more for a decision you will build on. That is why we start client campaigns at 12,000 emails a month: enough for a clear read every month."
+    },
+    {
+      "type": "h3",
+      "text": "4. Change one thing at a time"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** if you change the subject line, the offer and the list in the same week and replies jump, you don't know which change did it, so you can't repeat it. **How:** pick one thing (list, offer, first line, subject line or send time). Keep everything else the same. Send each version to a fresh group of people of similar size, at the same time."
+    },
+    {
+      "type": "h2",
+      "text": "How big must an A/B test be?"
+    },
+    {
+      "type": "p",
+      "text": "Comparing two versions needs more volume than reading one, and small differences need a lot more. These numbers come from the standard sample size formula for comparing two percentages (95% confidence, 80% power). You can check your own with [Evan Miller's free sample size calculator](https://www.evanmiller.org/ab-testing/sample-size.html)."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Version A reply rate",
+        "Version B reply rate",
+        "People needed per version",
+        "Total for the test"
+      ],
+      "rows": [
+        ["3%", "6% (double)", "about 750", "about 1,500"],
+        ["3%", "4.5% (half again)", "about 2,500", "about 5,000"],
+        ["3%", "3.5% (a small lift)", "about 19,700", "about 39,500"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "**What this means in practice:** with a few thousand emails you can find big wins (a better offer, a better list). You can't prove small tweaks (one word in a subject line). So test big changes first. Save small tweaks for when you send at real volume."
+    },
+    {
+      "type": "h2",
+      "text": "Size your own test in 5 steps"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "**Write down your current reply rate** from your last 1,000+ people. No data yet? Use 3.43% from the Instantly benchmark as a starting guess.",
+        "**Pick the lift that would matter**, for example from 3% to 4.5%. Be honest: most single changes don't double results.",
+        "**Look up the size** in the table above or in the calculator. That is people per version.",
+        "**Check your capacity.** People per version × 2 versions ÷ emails you can send per day = days the test needs. Example: 2,500 × 2 = 5,000 people. At 250 new people a day, that is 20 sending days.",
+        "**Add about 7 days** after the last email so late replies are counted. Then read the result once. No peeking and stopping early when one version looks ahead."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Problem finder: is it luck or a real problem?"
+    },
+    {
+      "type": "table",
+      "head": [
+        "What you see",
+        "Likely luck or real?",
+        "What to do"
+      ],
+      "rows": [
+        ["One weak week after 3 good ones", "Likely luck", "Keep sending. Read the 4-week trend"],
+        ["Zero interested leads from 200 emails", "Too small to tell", "Send at least 1,000 more before judging"],
+        ["Low numbers during warm-up", "Not real data yet", "Wait until inboxes send at full volume"],
+        ["Reply rate falls week after week for 3+ weeks", "Likely real", "Check bounces, spam rate and list quality first"],
+        ["Bounces suddenly over 2%", "Real", "Pause, verify the list again"],
+        ["Version B beats A by 1 point on 300 people each", "Likely luck", "Keep testing until each version reaches the size you planned"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Check your results with Claude"
+    },
+    {
+      "type": "prompt",
+      "label": "Is it luck or real? prompt",
+      "text": "Here are my cold email results:\n[for each campaign or version: name, people contacted, replies, positive replies, dates sent, and whether the inboxes were still warming up]\n\n1) For each one, calculate the reply rate and positive reply rate.\n2) Give the 95% range for each reply rate (normal approximation) so I can see how much is luck.\n3) If I'm comparing two versions, tell me if the difference is bigger than luck, and how many people per version I'd need to be sure (95% confidence, 80% power).\n4) Tell me plainly: KEEP SENDING, NEED MORE DATA, or REAL PROBLEM. For a real problem, name the most likely cause (list, inbox health, offer or copy) and ONE change to test.\nShow your math in simple words."
+    },
+    {
+      "type": "h2",
+      "text": "Common mistakes"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Mistake",
+        "Fix"
+      ],
+      "rows": [
+        ["Quitting cold email after 100 or 200 emails", "Plan for at least 1,000 people before any verdict"],
+        ["Reading numbers during warm-up", "Start the test clock at full sending volume"],
+        ["Judging by one week", "Read totals and the 4-week trend"],
+        ["Changing 3 things at once", "One change per test"],
+        ["Stopping a test the day one version looks ahead", "Decide the size first, read it once at the end"],
+        ["Testing tiny tweaks on a small list", "Test big changes first: offer, list, first line"]
+      ]
+    },
+    {
+      "type": "quote",
+      "text": "A tiny test is a coin flip. Send at real volume and the numbers finally mean something."
+    },
+    {
+      "type": "tip",
+      "label": "Remember",
+      "text": "If your outbound feels random, the problem is often a sample that is too small. Fix the volume first, then fix the copy."
+    }
+  ],
+  "resources": [
+    {
+      "name": "Instantly: 2026 Cold Email Benchmark Report",
+      "url": "https://instantly.ai/cold-email-benchmark-report-2026",
+      "note": "Average reply rate of 3.43%, used in the sample size table"
+    },
+    {
+      "name": "Evan Miller: Sample Size Calculator",
+      "url": "https://www.evanmiller.org/ab-testing/sample-size.html",
+      "note": "Free calculator to size any A/B test"
+    },
+    {
+      "name": "Our BRICKS guide",
+      "url": "https://wayneflow.com/guides/bricks.html",
+      "note": "The 14-day inbox warm-up checklist"
+    },
+    {
+      "name": "Our SCALE guide",
+      "url": "https://wayneflow.com/guides/scale.html",
+      "note": "Decide which campaign has earned more volume"
+    },
+    {
+      "name": "Claude",
+      "url": "https://claude.ai",
+      "note": "Paste the luck-or-real prompt"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the smallest test worth running?",
+      "a": "As a rule of thumb, about 1,000 people per version for a rough read, after warm-up is done. Under that, luck is bigger than most real differences."
+    },
+    {
+      "q": "Should I count emails or people?",
+      "a": "People. If your sequence has 3 emails, 1,000 people means about 3,000 emails. Counting people lets you compare campaigns with different sequence lengths."
+    },
+    {
+      "q": "I don't have 12,000 people to email. What now?",
+      "a": "Run fewer, bigger tests. Test one big change (like the offer) at a time, give each version the full size, and read the result once. Skip small tweaks until your volume grows."
+    },
+    {
+      "q": "How long should I wait before reading a test?",
+      "a": "Until each version reaches the size you planned, plus about 7 days after the last email so late replies are counted."
+    }
+  ]
+}
