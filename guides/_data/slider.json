@@ -1,0 +1,289 @@
+{
+  "slug": "slider",
+  "keyword": "SLIDER",
+  "date": "2026-12-02",
+  "draft": false,
+  "instantdm": "pending",
+  "reel_status": "live on Instagram since 2026-11-30 (posted without a guide file, added by the hourly checker)",
+  "case": "case-04",
+  "title": "The Outbound Setup Checklist: The Plan Behind 4 Deals and $10,000 a Month",
+  "description": "The outbound setup checklist from the reel: turn a goal of 4 deals a month into an email number, then the 20-day setup, warm-up and 3-month plan.",
+  "lead": "This is the full outbound setup checklist from the reel. You get the goal math (4 deals = $10,000), how to turn it into a sending number, the 20-day setup task by task, the 2-week warm-up and a 3-month plan.",
+  "insider": "This is the plan we run for clients: set up, warm up, then send steadily for months, not in bursts. In one full quarter, January to March 2026, steady sending of **236,545 emails brought 4,372 replies and 1,061 interested leads**. The checklist is the easy part; running the list, the inboxes and the follow-ups every day is what we do for clients.",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Start small: the 4-deal goal"
+    },
+    {
+      "type": "p",
+      "text": "Most agency owners chase a huge number and stall. Start with a goal you can plan for. If your clients pay about **$2,500 a deal**, then 4 deals is **$10,000 a month** (4 × $2,500). That's the whole goal. Four deals."
+    },
+    {
+      "type": "p",
+      "text": "$2,500 is an example. Use your own average deal and the same math: **monthly goal ÷ average deal = deals you need**. A $10,000 goal at $5,000 a deal is 2 deals. At $1,000 a deal it is 10."
+    },
+    {
+      "type": "tip",
+      "label": "The rule",
+      "text": "Pick the money goal, divide by your average deal, and plan for that number of deals. Not \"more leads\". A number."
+    },
+    {
+      "type": "h2",
+      "text": "Step 1: Turn the deal goal into a sending number"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** you can't set up the right number of inboxes until you know how many emails the goal needs. **How:** work backward through your funnel. These are example rates; replace them with your own after the first month."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Step",
+        "Example rate",
+        "For 4 deals"
+      ],
+      "rows": [
+        [
+          "Close rate",
+          "1 in 5 calls",
+          "20 sales calls"
+        ],
+        [
+          "Call share",
+          "1 in 2 interested replies",
+          "40 interested replies"
+        ],
+        [
+          "Interested share",
+          "1 in 4 replies",
+          "160 replies"
+        ],
+        [
+          "Reply rate",
+          "1 in 50 emails (2%)",
+          "8,000 emails a month"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "8,000 emails a month is about **400 emails a day** over 20 working days. That number decides how many sending domains and inboxes you need. Our [MATH guide](/guides/math.html) works out inboxes and domains for any daily volume, and our [TICKER guide](/guides/ticker.html) has the full deal math sheet."
+    },
+    {
+      "type": "h2",
+      "text": "Step 2: The 20-day setup"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** a careful setup is what keeps your emails in the inbox, not in spam. Skipping it is the most common reason cold email \"doesn't work\". **How:** do these tasks in order."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Days",
+        "Task",
+        "Done when"
+      ],
+      "rows": [
+        [
+          "1–2",
+          "Offer and audience",
+          "You can say who you help and what they get in one sentence"
+        ],
+        [
+          "3–5",
+          "Lead list",
+          "You have enough right-fit people for at least a month of sending"
+        ],
+        [
+          "6",
+          "Verify every email",
+          "Invalid emails removed; risky ones left out"
+        ],
+        [
+          "6–7",
+          "Fresh domains, inboxes, DNS records",
+          "SPF, DKIM, DMARC and MX all pass a checker"
+        ],
+        [
+          "7–20",
+          "Warm-up (2 weeks)",
+          "Warm-up emails land in the main inbox and scores are steady"
+        ]
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Fresh domains"
+    },
+    {
+      "type": "p",
+      "text": "Never send cold email from your main business domain. Buy a few similar domains, point each one to your real website, and create a few inboxes on each with a real name and photo. If something goes wrong, your main domain stays safe. Full steps are in our [KEYS guide](/guides/keys.html)."
+    },
+    {
+      "type": "h3",
+      "text": "A clean, checked list"
+    },
+    {
+      "type": "p",
+      "text": "Pull people who match your audience sentence, then run every email through a verifier. Keep \"valid\". Remove \"invalid\". Leave \"catch-all\" and \"unknown\" out at the start. Bounces tell inbox providers you are careless. See our [SCAN guide](/guides/scan.html)."
+    },
+    {
+      "type": "h3",
+      "text": "The right DNS records"
+    },
+    {
+      "type": "p",
+      "text": "[Google's sender guidelines](https://support.google.com/mail/answer/81126) say every sender must set up SPF or DKIM and keep the spam rate in Postmaster Tools below 0.3%. Senders of more than 5,000 messages a day to Gmail must set up SPF, DKIM and DMARC (DMARC can start at p=none), and the From domain must align with the SPF or DKIM domain. Set all of them up on every sending domain, even at low volume. Add MX records too, or replies will bounce."
+    },
+    {
+      "type": "h2",
+      "text": "Step 3: The 2-week warm-up"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** a new inbox has no history. If it suddenly emails hundreds of strangers, it looks like a spammer. Google's guidelines say to start with a low volume, increase it slowly and avoid sudden spikes. **How:** turn on a warm-up tool on every inbox and send no cold email for 14 days. Check the warm-up scores daily. Then start with small daily volume and raise it a little at a time. The day-by-day plan is in our [BRICKS guide](/guides/bricks.html)."
+    },
+    {
+      "type": "h2",
+      "text": "Step 4: The 3-month plan"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** one month of data is too little to judge a channel, and steady sending beats bursts. **How:** give the plan three months, with one job for each month."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Month",
+        "Main job",
+        "What you check"
+      ],
+      "rows": [
+        [
+          "Month 1",
+          "Setup, warm-up, first sends",
+          "Bounce rate, inbox placement, first replies"
+        ],
+        [
+          "Month 2",
+          "Reach the daily volume, test 2 email versions",
+          "Reply rate and interested share by version"
+        ],
+        [
+          "Month 3",
+          "Keep the winner, refresh the list",
+          "Calls booked, deals closed, emails per deal"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Results can start in month 1. The three months give the number time to build. That's why our standard program runs 3 months."
+    },
+    {
+      "type": "h2",
+      "text": "Problem finder"
+    },
+    {
+      "type": "table",
+      "head": [
+        "What you see",
+        "Likely cause",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "Bounce rate above 2%",
+          "List not verified, or catch-alls included",
+          "Pause, verify again, remove risky emails"
+        ],
+        [
+          "Warm-up emails going to spam",
+          "SPF, DKIM or DMARC missing or broken",
+          "Check every domain with a DNS checker and fix"
+        ],
+        [
+          "Replies, but nobody interested",
+          "Offer is unclear or list is the wrong fit",
+          "Rewrite the one-sentence offer; tighten the audience"
+        ],
+        [
+          "Interested replies, but few calls",
+          "Slow or pushy follow-up",
+          "Reply within hours and offer two times to talk"
+        ],
+        [
+          "Good month, then a slump",
+          "Sending in bursts or the list ran out",
+          "Send every working day; add new leads weekly"
+        ]
+      ]
+    },
+    {
+      "type": "prompt",
+      "label": "Outbound plan prompt",
+      "text": "My monthly revenue goal from new clients: $[goal].\nMy average deal: $[amount].\nMy rates (or use: reply 2%, interested 25%, call 50%, close 20%): [rates].\nMy buyer: [one sentence].\n\n1) Tell me how many deals I need a month.\n2) Work backward to calls, interested replies, replies and emails a month. Show each step.\n3) Turn that into emails per working day (20 working days).\n4) Give me a dated checklist from today: 20-day setup (offer, list, verification, domains, SPF/DKIM/DMARC/MX, 14-day warm-up), then a 3-month sending plan with one goal per month.\nCheck all math twice."
+    },
+    {
+      "type": "quote",
+      "text": "A clear offer. A checked list. A safe setup. Steady volume. That's the whole system."
+    }
+  ],
+  "resources": [
+    {
+      "name": "Google: Email sender guidelines",
+      "url": "https://support.google.com/mail/answer/81126",
+      "note": "SPF or DKIM for all; SPF, DKIM and DMARC above 5,000 a day; spam rate under 0.3%; ramp volume slowly"
+    },
+    {
+      "name": "Google Postmaster Tools",
+      "url": "https://postmaster.google.com",
+      "note": "Free spam rate and domain reputation dashboard"
+    },
+    {
+      "name": "Our PAYDAY guide",
+      "url": "https://wayneflow.com/guides/payday.html",
+      "note": "The 20-day setup, day by day"
+    },
+    {
+      "name": "Our BRICKS guide",
+      "url": "https://wayneflow.com/guides/bricks.html",
+      "note": "The 14-day warm-up plan"
+    },
+    {
+      "name": "Our MATH guide",
+      "url": "https://wayneflow.com/guides/math.html",
+      "note": "Inboxes and domains for your daily volume"
+    },
+    {
+      "name": "Our TICKER guide",
+      "url": "https://wayneflow.com/guides/ticker.html",
+      "note": "The deal math sheet"
+    },
+    {
+      "name": "Claude",
+      "url": "https://claude.ai",
+      "note": "Run the outbound plan prompt"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why start with 4 deals and not a bigger goal?",
+      "a": "A small, clear goal is easy to plan and easy to measure. Once 4 deals a month is steady, you raise the sending number and the goal together."
+    },
+    {
+      "q": "Can I skip the warm-up?",
+      "a": "No. New inboxes need about 2 weeks of warm-up before cold email. Skipping it is the fastest way into the spam folder."
+    },
+    {
+      "q": "Do I need DMARC at low volume?",
+      "a": "Google only requires it above 5,000 emails a day to Gmail, but it takes minutes to add and helps trust. Set it up on every sending domain."
+    },
+    {
+      "q": "When will the first deal come?",
+      "a": "Often in the first weeks of sending, but it depends on your offer, list and sales cycle. Plan on 3 months for steady results."
+    }
+  ]
+}

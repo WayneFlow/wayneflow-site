@@ -1,0 +1,321 @@
+{
+  "slug": "ticker",
+  "keyword": "TICKER",
+  "date": "2026-12-02",
+  "draft": false,
+  "instantdm": "pending",
+  "reel_status": "live on Instagram since 2026-11-30 (posted without a guide file, added by the hourly checker)",
+  "case": "case-02",
+  "title": "The Deal Math Sheet: What One Extra Deal a Month Is Worth to Your Agency",
+  "description": "The deal math sheet from the reel: what one extra deal a month adds in a year, and how many cold emails it takes to win it, with formulas.",
+  "lead": "This is the full deal math sheet from the reel. You get the one-line formula, a table for different deal sizes, a way to work out how much outreach one extra deal needs, spreadsheet formulas and a prompt that runs your numbers.",
+  "insider": "We start every client plan from their deal size, not from an email count. On our construction software campaign, 31 demos turned into **6 signed annual contracts**; at our clients' average deal of $2,500 that is $15,000 in closed revenue from emails to strangers. The math is the easy part; building the list, the inboxes and the follow-ups that bring the extra deal every month is what we do for clients.",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The short answer"
+    },
+    {
+      "type": "p",
+      "text": "**One extra deal a month × 12 = what it adds to your year.** Say your average deal is about **$2,500**. That is an example, so use your own number. One extra deal a month is $2,500. Over 12 months that is 12 extra deals. 12 × $2,500 = **$30,000 a year**."
+    },
+    {
+      "type": "p",
+      "text": "You don't need ten new clients to change your year. You need one more good deal every month. Small gains add up fast when they repeat."
+    },
+    {
+      "type": "tip",
+      "label": "The rule",
+      "text": "Write your average deal size. Multiply it by 12. That is what one steady extra deal a month is worth to you."
+    },
+    {
+      "type": "h2",
+      "text": "Step 1: Find your real average deal size"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** every other number on this sheet starts here. If you guess too high, you will plan too little outreach. **How:**"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Open your invoices or CRM for the last 6 to 12 months.",
+        "Add up the money from **new** deals only (not renewals or upsells).",
+        "Divide by the number of new deals. That is your average deal size.",
+        "If you charge monthly, use what a client pays in the first year (monthly fee × months they usually stay, up to 12)."
+      ]
+    },
+    {
+      "type": "tip",
+      "label": "Keep it honest",
+      "text": "Leave out your one giant outlier deal. It makes the average look better than what a normal month brings."
+    },
+    {
+      "type": "h2",
+      "text": "Step 2: See what one extra deal adds"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** seeing the yearly number makes a small monthly goal feel worth the work. **How:** multiply by 12. Here is the table for common deal sizes."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Average deal",
+        "1 extra deal a month, per year",
+        "2 extra deals a month, per year"
+      ],
+      "rows": [
+        [
+          "$1,000",
+          "$12,000",
+          "$24,000"
+        ],
+        [
+          "$2,500",
+          "$30,000",
+          "$60,000"
+        ],
+        [
+          "$5,000",
+          "$60,000",
+          "$120,000"
+        ],
+        [
+          "$10,000",
+          "$120,000",
+          "$240,000"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step 3: Work out what one extra deal takes"
+    },
+    {
+      "type": "p",
+      "text": "**Why:** a goal without an outreach number is just a wish. Every deal comes from a chain: emails → replies → interested replies → sales calls → a closed deal. **How:** use four rates from your own results. If you have no data yet, start with the example rates below and replace them after your first month."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Step",
+        "Example rate",
+        "What it means"
+      ],
+      "rows": [
+        [
+          "Reply rate",
+          "2%",
+          "1 reply for every 50 emails"
+        ],
+        [
+          "Interested share",
+          "25%",
+          "1 in 4 replies wants to talk"
+        ],
+        [
+          "Call share",
+          "50%",
+          "1 in 2 interested people books and shows up to a call"
+        ],
+        [
+          "Close rate",
+          "20%",
+          "1 in 5 calls becomes a deal"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "These are example rates, not a promise. For context: in our full-quarter case study, about 1 in 4 replies came from an interested buyer, and in our construction software case, about 1 in 5 demos became a signed contract. Your rates depend on your offer, list and market."
+    },
+    {
+      "type": "h2",
+      "text": "Worked example: one extra $2,500 deal a month"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "**1 deal** at a 20% close rate needs **5 sales calls** (1 ÷ 0.20).",
+        "**5 calls** at a 50% call share need **10 interested replies** (5 ÷ 0.50).",
+        "**10 interested replies** at a 25% interested share need **40 replies** (10 ÷ 0.25).",
+        "**40 replies** at a 2% reply rate need **2,000 emails** (40 ÷ 0.02).",
+        "**2,000 emails a month** is about **100 emails a day** over 20 working days."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Now flip it around. 2,000 emails a month is 24,000 emails a year, and they bring the extra $30,000. That means each email is worth about **$1.25** to you ($30,000 ÷ 24,000). That number helps you decide what a lead list, inboxes or a team are really worth."
+    },
+    {
+      "type": "h2",
+      "text": "The sheet: paste this into Google Sheets"
+    },
+    {
+      "type": "p",
+      "text": "Put your numbers in row 2 under these headers. Type rates as decimals (2% = 0.02)."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Cell",
+        "What to type",
+        "Example"
+      ],
+      "rows": [
+        [
+          "A1 / A2",
+          "Average deal",
+          "2500"
+        ],
+        [
+          "B1 / B2",
+          "Extra per year: =A2*12",
+          "30000"
+        ],
+        [
+          "C1 / C2",
+          "Reply rate",
+          "0.02"
+        ],
+        [
+          "D1 / D2",
+          "Interested share",
+          "0.25"
+        ],
+        [
+          "E1 / E2",
+          "Call share",
+          "0.5"
+        ],
+        [
+          "F1 / F2",
+          "Close rate",
+          "0.2"
+        ],
+        [
+          "G1 / G2",
+          "Emails per deal: =1/(C2*D2*E2*F2)",
+          "2000"
+        ],
+        [
+          "H1 / H2",
+          "Emails per working day: =G2/20",
+          "100"
+        ],
+        [
+          "I1 / I2",
+          "Value per email: =A2/G2",
+          "1.25"
+        ]
+      ]
+    },
+    {
+      "type": "tip",
+      "label": "Want 2 extra deals?",
+      "text": "Multiply G2 and H2 by 2. The rates stay the same, so the outreach doubles: about 4,000 emails a month for 2 extra deals at these example rates."
+    },
+    {
+      "type": "h2",
+      "text": "Common mistakes with deal math"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Mistake",
+        "What happens",
+        "Fix"
+      ],
+      "rows": [
+        [
+          "Using your biggest deal as the average",
+          "You plan too little outreach and miss the goal",
+          "Use the real average of new deals"
+        ],
+        [
+          "Counting renewals as new deals",
+          "The average looks bigger than new business really is",
+          "Use new deals only"
+        ],
+        [
+          "Planning with someone else's reply rate",
+          "Your plan can be off by a lot",
+          "Start with an example, then switch to your own rates after month 1"
+        ],
+        [
+          "Expecting the extra deal in week one",
+          "You quit before the system has time to work",
+          "Plan setup time first (see our [PAYDAY guide](/guides/payday.html))"
+        ],
+        [
+          "Sending all 2,000 emails in two days",
+          "Spam folder and a damaged domain",
+          "Spread volume evenly across working days, as [Google's sender guidelines](https://support.google.com/mail/answer/81126) advise: no sudden spikes"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Where the extra deal comes from"
+    },
+    {
+      "type": "p",
+      "text": "Referrals and ads are great, but you can't turn them up on demand. Outbound is the channel you control. A cold email system reaches the right people on a schedule, and you build a list you can reach again and again. That is why the outreach number in Step 3 matters: once you know it, getting the extra deal becomes a daily task, not a hope."
+    },
+    {
+      "type": "prompt",
+      "label": "Deal math prompt",
+      "text": "My average new deal is about $[amount].\nFrom my results (or use these as a start): reply rate [x]%, interested share [x]%, call share [x]%, close rate [x]%.\n\n1) Tell me what 1, 2 and 3 extra deals a month add to my year.\n2) For 1 extra deal a month, show the full chain: emails -> replies -> interested replies -> calls -> deals. Show each division.\n3) Tell me how many emails a working day that is (20 working days a month).\n4) Tell me what each email is worth to me.\n5) Point out which of my rates looks weakest and one way to improve it.\nCheck every calculation twice."
+    },
+    {
+      "type": "quote",
+      "text": "You don't need ten new clients. You need one more good deal, every month."
+    }
+  ],
+  "resources": [
+    {
+      "name": "Google: Email sender guidelines",
+      "url": "https://support.google.com/mail/answer/81126",
+      "note": "Send at a steady rate, avoid sudden volume spikes, keep spam rate under 0.3%"
+    },
+    {
+      "name": "Our SLOT guide",
+      "url": "https://wayneflow.com/guides/slot.html",
+      "note": "Find your own emails-per-deal number from real results"
+    },
+    {
+      "name": "Our PAYDAY guide",
+      "url": "https://wayneflow.com/guides/payday.html",
+      "note": "The 20-day setup before your first cold email"
+    },
+    {
+      "name": "Google Sheets",
+      "url": "https://sheets.google.com",
+      "note": "Paste the formulas above"
+    },
+    {
+      "name": "Claude",
+      "url": "https://claude.ai",
+      "note": "Run the deal math prompt"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What if I don't know my rates yet?",
+      "a": "Start with the example rates on this page, send for one full month, then replace each one with your real numbers. The sheet gets more accurate every month."
+    },
+    {
+      "q": "I charge monthly. What is my deal size?",
+      "a": "Use what a new client pays you in their first year: monthly fee times the months they usually stay, up to 12."
+    },
+    {
+      "q": "Is 100 emails a day a lot?",
+      "a": "It is more than one inbox should send. Spread it across several warmed-up inboxes on separate sending domains, and ramp up slowly."
+    },
+    {
+      "q": "How fast will the extra deal come?",
+      "a": "Setup and warm-up take about 20 days before the first cold email. Results can start in month 1, but plan on a few months to make it steady."
+    }
+  ]
+}
